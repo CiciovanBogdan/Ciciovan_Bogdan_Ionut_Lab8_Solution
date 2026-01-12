@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../MovieRecommenderGrpcService/MovieRecommenderGrpcService.csproj" />
+  <Project Path="Ciciovan_Bogdan_Ionut_Lab8.csproj" />
+</Solution>
